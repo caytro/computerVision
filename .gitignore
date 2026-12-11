@@ -1,0 +1,13 @@
+# Jeux de données volumineux
+images/datasets/
+
+# Résultats des traitements
+results/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/

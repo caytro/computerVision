@@ -1,0 +1,6 @@
+name: opencv-env
+channels:
+  - defaults
+dependencies:
+  - opencv
+prefix: /home/sylvain/anaconda3/envs/opencv-env
